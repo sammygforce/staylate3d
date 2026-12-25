@@ -6,7 +6,7 @@ A house by the sea with a club under the pool. A game for adults, 18 and over, n
 
 This is **0.1 Beta**, the very first version. It's free and it runs on Windows.
 
-**[Download 0.1 Beta (887 MB)](https://github.com/sammygforce/staylate3d/releases/download/v0.1/StayLate3D-0.1-Beta.zip)** · [Website and pictures](https://staylate3d.pages.dev) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
+**[Download 0.1 Beta (889 MB)](https://github.com/sammygforce/staylate3d/releases/download/v0.1/StayLate3D-0.1-Beta.zip)** · [Website and pictures](https://staylate3d.pages.dev) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
 
 ## Before your first evening
 
