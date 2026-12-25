@@ -4,15 +4,17 @@
 
 A house by the sea with a club under the pool. A game for adults, 18 and over, never explicit.
 
-This is **0.1 Beta**, the very first version. It's free and it runs on Windows.
+This is **0.1.1 Beta**. It's early, it's free and it runs on Windows.
 
-**[Download 0.1 Beta (889 MB)](https://github.com/sammygforce/staylate3d/releases/download/v0.1/StayLate3D-0.1-Beta.zip)** · [Website and pictures](https://staylate3d.pages.dev) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
+**[Download the installer (5 MB)](https://github.com/sammygforce/staylate3d/releases/latest/download/StayLate3D-Setup.exe)** · [Website and pictures](https://staylate3d.pages.dev) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
 
 ## Before your first evening
 
-1. Unpack the whole zip into a folder of its own. You need about 3 GB of room for it.
-2. Open **StayLate3D.exe** in that folder.
-3. We are new, so Windows may say "Windows protected your PC". Press **More info**, then **Run anyway**. Do that only with a file from here or from our website.
+1. Open **StayLate3D-Setup.exe**. We are new, so your browser may ask if you want to keep it, and Windows may say "Windows protected your PC". Press **More info**, then **Run anyway**. Do that only with a file from here or from our website.
+2. Press **Install**. It gets the rest, 532 MB, and makes a shortcut. You need about 2 GB of room.
+3. That's it. When there is a new version it tells you, and it gets only what changed.
+
+Rather have one big file? Here is [the zip](https://github.com/sammygforce/staylate3d/releases/download/v0.1.1/StayLate3D-0.1.1-Beta.zip), 889 MB. Unpack it into a folder of its own and open **StayLate3D.exe** there. It doesn't update itself.
 
 **What your PC needs:** Windows 10 or 11, 64 bit, and a real graphics card. We have tried it on one PC so far: Windows 11 with a GTX 1080. If the picture is slow, press Esc and choose Settings, Quality, Light.
 
