@@ -1,12 +1,12 @@
 # StayLate3D
 
-![StayLate3D. A house by the sea at dusk, seen across its pool](house.jpg)
+![The house by the sea at night, with the pool in front](house.jpg)
 
 A house by the sea with a club under the pool. A game for adults, 18 and over, never explicit.
 
-This is **0.1 Beta**, our first version. It is free and it runs on Windows.
+This is **0.1 Beta**, the very first version. It's free and it runs on Windows.
 
-**[Download 0.1 Beta (888 MB)](https://github.com/sammygforce/staylate3d/releases/download/v0.1/StayLate3D-0.1-Beta.zip)** · [Website and pictures](https://staylate3d.pages.dev)
+**[Download 0.1 Beta (887 MB)](https://github.com/sammygforce/staylate3d/releases/download/v0.1/StayLate3D-0.1-Beta.zip)** · [Website and pictures](https://staylate3d.pages.dev) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
 
 ## Before your first evening
 
@@ -30,8 +30,8 @@ Voice, accounts, evenings with people you don't know, game pads, a Mac version. 
 
 ## Tell us
 
-Something broke, or you miss something? Open [a new message here](https://github.com/sammygforce/staylate3d/issues). Everybody can read it, so leave out what is private. In the game, Esc and then *Tell us* writes your words and a cleaned log into one file you can add.
+Something broke, or you miss something? Come to [our Discord](https://discord.gg/tm9jdyV8N3) or open [a new message here](https://github.com/sammygforce/staylate3d/issues). Everybody can read both, so leave out what is private. In the game, Esc and then *Tell us* writes your words, a cleaned log and, if you leave the tick, a picture of the screen into one file you can add. Look through it before you share it.
 
-It is free and early, and it comes as it is: we can't promise that it runs well on every PC.
+It's free and it's early, so it comes as it is. We can't promise that it runs well on every PC.
 
 © 2026 StayLate3D. All rights reserved. The files are for playing. Please don't copy them, pass on changed ones or take them apart.
