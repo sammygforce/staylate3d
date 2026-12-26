@@ -18,7 +18,7 @@ This is **0.1.1 Beta**. It's early, it's free and it runs on Windows.
 
 Rather have one big file? Here is [the zip](https://github.com/sammygforce/staylate3d/releases/download/v0.1.1/StayLate3D-0.1.1-Beta.zip), 889 MB. Unpack it into a folder of its own and open **StayLate3D.exe** there. It doesn't update itself.
 
-**What your PC needs:** Windows 10 or 11, 64 bit, and a real graphics card. We have tried it on one PC so far: Windows 11 with a GTX 1080. If the picture is slow, press Esc and choose Settings, Quality, Light.
+**What your PC needs:** Windows 10 or 11, 64 bit, and a real graphics card. We recommend a GTX 1080 or newer. If the picture is slow, press Esc and choose Settings, Quality, Light.
 
 ## What you can do tonight
 
@@ -26,7 +26,7 @@ Rather have one big file? Here is [the zip](https://github.com/sammygforce/stayl
 - Change clothes, sit down nearly anywhere, dance alone or with somebody
 - Pour a drink, put on a record, play the piano, sit by the fire, say hello to the cat
 - Change the evening's light, take photos
-- Let friends in over your own home network. We have only tried that on one PC
+- Let friends in over your own home network
 
 ## What is not there yet
 
