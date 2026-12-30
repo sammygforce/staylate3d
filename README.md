@@ -4,19 +4,19 @@
 
 Dress up. Go out. Stay late. A game for adults, 18 and over, never explicit.
 
-This is **0.2.1 Beta**. It's early, it's free and it runs on Windows.
+This is **0.2.2 Beta**. It's early, it's free and it runs on Windows.
 
 **[Download the installer (5 MB)](https://github.com/sammygforce/staylate3d/releases/latest/download/StayLate3D-Setup.exe)** · [Website and pictures](https://staylate3d.com) · [Join our Discord](https://discord.gg/tm9jdyV8N3)
 
 ## Before your first evening
 
 1. Open **StayLate3D-Setup.exe**. We are new, so your browser may ask if you want to keep it, and Windows may say "Windows protected your PC". Press **More info**, then **Run anyway**. Do that only with a file from here or from our website.
-2. Press **Install**. It gets the rest, 644 MB, and makes a shortcut. You need about 2 GB of room.
+2. Press **Install**. It gets the rest, 648 MB, and makes a shortcut. You need about 2 GB of room.
 3. That's it. When there is a new version it tells you, and it gets only what changed.
 
-Rather have one big file? Here is [the zip](https://github.com/sammygforce/staylate3d/releases/download/v0.2.1/StayLate3D-0.2.1-Beta.zip), 953 MB. Unpack it into a folder of its own and open **StayLate3D.exe** there. It doesn't update itself.
+Rather have one big file? Here is [the zip](https://github.com/sammygforce/staylate3d/releases/download/v0.2.2/StayLate3D-0.2.2-Beta.zip), 962 MB. Unpack it into a folder of its own and open **StayLate3D.exe** there. It doesn't update itself.
 
-**What your PC needs:** Windows 10 or 11, 64 bit, and a real graphics card. We recommend a GTX 1080 or newer. If the picture is slow, press Esc and choose Settings, Quality, Light.
+**What your PC needs:** Windows 10 or 11, 64 bit, and a real graphics card. We recommend a GTX 1080 or newer. If the picture is slow, press Esc, choose Settings, and under Video set Quality to Light.
 
 ## What you can do tonight
 
